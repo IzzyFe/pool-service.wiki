@@ -1,0 +1,5 @@
+We're at this point in the world where we are really watching what we have to say. We have a lot of character defects. Personally, some of mine are sometimes I feel I'm above the law, I hate being held back by others. I believe in freedom to the fullest extent in living in America, but sometimes I may take it too far.
+
+I used to have a passion for comedy, being an amateur stand-up comedian. It's almost too hard to do that in this day and age. People can get offended by anything, and they need to make their point known. It's gotten so bad that I've since given up and moved into the web developing world. I started my first website for a [pool service](http://www.poolserviceswalnutcreek.com) that I'm working on. I've tried bringing up jokes with some customers and I'm quickly learning that I really need to watch what I say to others. I treat everyone with respect, but it seems people get their feelings hurt so easily. 
+
+Now, I think I'm going to stick to the web developing. I love it, hopefully I can find it to be a passion. 
